@@ -584,6 +584,7 @@ section {
 }
 
 
+
 /* ==========================================
    PROJECTS SECTION
 ========================================== */
@@ -602,16 +603,13 @@ section {
     );
 
     border: 1px solid var(--border);
-
     overflow: hidden;
-
     transition: 0.35s;
     position: relative;
 }
 
 .project-card::before {
     content: "";
-
     position: absolute;
     inset: 0;
 
@@ -690,23 +688,68 @@ section {
 .project-tags span {
     background: rgba(88, 170, 255, 0.08);
     color: #9ecfff;
-
     padding: 6px 10px;
-
     border: 1px solid rgba(88, 170, 255, 0.15);
-
     font-size: 9px;
 }
 
+/* LIVE PROJECT BUTTON */
+
 .project-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    margin-top: 5px;
+    padding: 11px 17px;
+
+    border: 1px solid rgba(88, 170, 255, 0.4);
+    border-radius: 7px;
+
+    background: rgba(88, 170, 255, 0.08);
     color: var(--blue);
-    font-size: 11px;
-    transition: 0.3s;
+
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.project-link i {
+    font-size: 12px;
+    transition: transform 0.3s ease;
 }
 
 .project-link:hover {
-    color: white;
+    background: var(--blue-dark);
+    border-color: var(--blue-dark);
+    color: #ffffff;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 7px 22px rgba(22, 119, 239, 0.25);
 }
+
+.project-link:hover i {
+    transform: translate(2px, -2px);
+}
+
+/* COLLEGE GROUP PROJECT LABEL */
+
+.project-note {
+    margin-top: 13px;
+    color: var(--gray);
+    font-size: 11px;
+}
+
+.project-note i {
+    color: var(--blue);
+    margin-right: 6px;
+}
+
 
 
 /* ==========================================
